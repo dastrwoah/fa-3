@@ -1,0 +1,33 @@
+h1, h2, p {
+    font-family: sans-serif;
+    width: 300px;
+    background-color: aquamarine;
+    text-align: center;
+    font-size: large;
+    margin-left: auto;
+    margin-right: auto;
+}
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.content {
+    width: 80%;
+    margin: auto;
+    font-family: sans-serif;
+    font-size: large;
+    background-color: aquamarine;
+}
+
+#footer {
+    border: black 2px solid;
+    font-family: sans-serif;
+    background: aquamarine;
+    padding: 10px 20px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: auto;
+    z-index: 100;
+}
